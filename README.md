@@ -4,9 +4,9 @@ A simple C# Console App project that shows all occurrences of Friday the 13th wi
 
 ## How to use
 
-1. type in the starting range date
-2. type in the ending range date
-3. get your output
+1. Type in the starting range date
+2. Type in the ending range date
+3. Get your output
 
 ## Menu:
 
