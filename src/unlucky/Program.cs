@@ -163,8 +163,6 @@ static void WaitForInput(int appendLines = 0, string action = "continue")
         Console.WriteLine();
     }
 }
-<<<<<<< HEAD:src/unlucky/Program.cs
-=======
 static void Error(string error, int appendLines = 0, string action = "continue")
 {
     Console.ForegroundColor = ConsoleColor.Red;
@@ -196,4 +194,3 @@ class Search
         Results = results;
     }
 }
->>>>>>> origin/main:unlucky/Program.cs
